@@ -1,1 +1,0 @@
-Welcome to the port-scanner wiki!Today I will expose my future plans for this repository,I will try to add more nmap options and additional scripts,I will maybe,in a long time add a graphical user interface and make everything simpler,thank you for your support and future feedback !
